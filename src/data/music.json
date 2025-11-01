@@ -1,0 +1,72 @@
+{
+    "courses" : [
+        {
+            "id": 1,
+            "title": "Guiter Fundamentals",
+            "slug": "guitar-fundamentals",
+            "description": "Learn the basics of music theory, including scales, chords, and rhythm.",
+            "price": 49.99, 
+            "instructor": "Jane Doe",
+            "isFeatured": true,
+            "duration": "6 weeks",
+            "image": "/courses/guitar-image.jpg"
+        },
+        {
+            "id": 2,
+            "title": "Piano for Beginners",
+            "slug": "piano-for-beginners",
+            "description": "Start your journey with piano playing, covering essential techniques and songs.",
+            "price": 59.99,
+            "instructor": "John Smith",
+            "isFeatured": true,
+            "duration": "8 weeks",
+            "image": "/courses/piano-image.jpg"
+        },
+        {
+            "id": 3,
+            "title": "Advanced Drumming Techniques",
+            "slug": "advanced-drumming-techniques",
+            "description": "Enhance your drumming skills with advanced techniques and complex rhythms.",
+            "price": 69.99,
+            "instructor": "Mike Johnson",
+            "isFeatured": false,
+            "duration": "10 weeks",
+            "image": "/courses/drumming-image.jpg"
+        },
+        {
+            "id": 4,
+            "title": "Vocal Training Masterclass",
+            "slug": "vocal-training-masterclass",
+            "description": "Improve your singing abilities with professional vocal training exercises.",
+            "price": 79.99,
+            "instructor": "Emily Davis",
+            "isFeatured": true,
+            "duration": "12 weeks",
+            "image": "/courses/lute-image.jpg"
+        },
+        {
+            "id": 5,
+            "title": "Music Production Basics",
+            "slug": "music-production-basics",
+            "description": "Learn the fundamentals of music production using popular software tools.",
+            "price": 89.99,
+            "instructor": "Chris Lee",
+            "isFeatured": true,
+            "duration": "8 weeks",
+            "image": "/courses/volumetric-image.jpg"
+        },
+        {
+            "id": 6,
+            "title": "Music Production Basics",
+            "slug": "music-production-basics",
+            "description": "Learn the fundamentals of music production using popular software tools.",
+            "price": 89.99,
+            "instructor": "Chris Lee",
+            "isFeatured": true,
+            "duration": "8 weeks",
+            "image": "/courses/sexaphone-image.jpg"
+        }
+        
+        
+    ]
+}
